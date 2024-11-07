@@ -1,0 +1,59 @@
+# Node modules
+node_modules/
+
+# Build output
+build/
+dist/
+
+# Dependency directories
+jspm_packages/
+
+# Environment files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# IDE or editor specific files
+.vscode/
+.idea/
+*.sublime-workspace
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Coverage reports
+coverage/
+
+# .eslintcache
+.eslintcache
+
+# Next.js build directory (for Next.js apps)
+.next/
+
+# Parcel-bundler cache (for Parcel apps)
+.cache/
+
+# Expo (for React Native apps with Expo)
+.expo/
+
+# Storybook build directory (if using Storybook)
+.out/
+
+# React Native specific (if applicable)
+android/
+ios/
+
+# Test output
+test-results/
+
+# Temporary files
+*.swp
+
