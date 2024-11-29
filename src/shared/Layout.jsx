@@ -1,17 +1,30 @@
-import React from 'react'
-import Navbar from './Navbar'
-import Footer from './Footer'
+import React from "react";
+import Navbar from "./Navbar";
+import Footer from "./Footer";
 
-
-
-const Layout = ({children}) => {
+const Layout = (props) => {
   return (
-    <div>
-      <Navbar/>
-      <div className='min-h-[70vh]'>{children}</div>
-      <Footer/>
-    </div>
-  )
-}
+    <div className="overflow-x-hidden">
+      <Navbar className="fixed top-0 z-[50]" />
+      <div className="bg-orange-600 w-full h-[100px] md:h-[120px] flex flex-col px-6 md:px-16 py-4  relative">
+        <h1 className="text-white text-2xl md:text-3xl font-semibold">
+          {props.navOpt2}
+        </h1>
 
-export default Layout
+        <div className="text-white text-sm md:text-base font-medium flex space-x-2 mt-2 md:mt-0">
+          <span className="text-gray-900">{props.navOpt}</span>
+          <span className="text-white">|</span>
+          <span className="text-white hover:text-gray-300 cursor-pointer">
+            {props.navOpt2}
+          </span>
+        </div>
+      </div>
+      <div className="flex-grow px-4 sm:px-6 md:px-16 py-4 md:py-6">
+        {props.children}
+      </div>
+      <Footer />
+    </div>
+  );
+};
+
+export default Layout;

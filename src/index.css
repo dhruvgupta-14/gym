@@ -1,6 +1,35 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
+
+.animate-blink {
+  animation: blink 1s step-end infinite;
+}
+
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 4px;  
+}
+
+/* Vertical scrollbar thumb styling */
+::-webkit-scrollbar-thumb {
+  background-color: rgb(69, 69, 69); 
+  border-radius: 10px;  
+}
+
+/* Styling for the scrollbar track */
+::-webkit-scrollbar-track {
+  background: #f1f1f1;  /* Set the background of the track */
+}
+
+
+
 @layer base {
   :root {
     --background: 0 0% 100%;
@@ -64,4 +93,5 @@
     @apply bg-background text-foreground;
   }
 }
+
  

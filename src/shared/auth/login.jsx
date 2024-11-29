@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 import { Label } from "@/components/ui/label";
 import { Input } from "@/components/ui/input";
 import { Button } from "@/components/ui/button";
-
+import image from "@/assets/loginImg.jpg"
 
 
 
@@ -13,10 +13,12 @@ const Login = () => {
   return (
     <div>
       
-      <div className="flex items-center justify-center max-w-7xl mx-auto min-h-[65vh]">
+      <div className="flex flex-wrap py-4 items-center justify-center max-w-7xl mx-auto h-[100vh]">
+        <div>
+          <img src={image} alt="" className="h-[400px]" />
+        </div>
         <form
-          // onSubmit={submitHandler}
-          className="w-1/2 border border-gray-200 rounded-md p-4 my-10"
+          className="border border-gray-200 rounded-md p-4 my-10"
         >
           <h1 className="font-bold text-xl mb-5">Login</h1>
 
