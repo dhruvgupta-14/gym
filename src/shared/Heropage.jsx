@@ -47,9 +47,9 @@ const Heropage = (props) => {
       <img
         src={image}
         alt="IIT Kharagpur"
-        className="w-[96vw] border rounded-lg max-h-[85vh]"
+        className="w-[96vw] border rounded-lg max-h-[85vh] "
       />
-
+      <div className="absolute inset-0 w-[98vw] max-h-[85vh] rounded-lg bg-gradient-to-t from-orange-500 to-transparent opacity-70"></div>
       {/* Content Overlay */}
       <div className="absolute flex flex-col justify-center items-center space-y-8 rounded-lg p-4 text-center">
         {/* Dynamic Typing Effect for Title */}
