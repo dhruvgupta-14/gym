@@ -12,7 +12,7 @@ const Home = () => {
   }
   return (
 
-    <div className='overflow-x-hidden'>
+    <div className='overflow-x-hidden bg-[#eff5fb] text-[#081721] dark:bg-[#040a10] dark:text-[#deedf7]'>
       <Navbar/>
       <Heropage onScrollToSlots={Scroll}/>
       <div ref={scrollRef}> 

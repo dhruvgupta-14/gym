@@ -53,7 +53,7 @@ const Footer = () => {
     }  
   ]
   return (
-    <footer className="w-full bg-gray-50 dark:bg-black shadow-lg rounded-lg border ">
+    <footer className="w-full bg-[#eff5fb] text-[#081721] dark:bg-[#040a10] dark:text-[#deedf7] shadow-lg rounded-lg border-t-2 ">
       <div className="w-[95%] mx-auto flex justify-between  pb-4 flex-col lg:flex-row pt-[16px]">
         <div className="flex flex-col justify-center items-center text-center w-full lg:w-[32.5%] border-b-3 lg:border-r-3 lg:border-b-0 border-dashed border-gray-500">
           <div className=" mb-2 hidden lg:block">
@@ -74,19 +74,19 @@ const Footer = () => {
           <div className="flex justify-around w-full px-20">
             <Link
               to="https://www.facebook.com/TSG.IITKharagpur"
-              className="text-black dark:text-white text-2xl hover:text-yellow-500 transition ease-out duration-500"
+              className="text-black dark:text-white text-2xl hover:text-orange-500 transition ease-out duration-500"
             >
               <FaFacebook />
             </Link>
             <Link
               to="https://github.com/tsg-iitkgp"
-              className="text-black dark:text-white text-2xl hover:text-yellow-500 transition ease-out duration-500"
+              className="text-black dark:text-white text-2xl hover:text-orange-500 transition ease-out duration-500"
             >
               <FaGithub />
             </Link>
             <Link
               to="https://www.youtube.com/channel/UCuTNELMlkNfJxAQ2vGJIe5Q"
-              className="text-black dark:text-white text-2xl hover:text-yellow-500 transition ease-out duration-500"
+              className="text-black dark:text-white text-2xl hover:text-orange-500 transition ease-out duration-500"
             >
               <FaYoutube />
             </Link>
@@ -94,7 +94,7 @@ const Footer = () => {
               href="https://www.instagram.com/tsg.iitkharagpur/?hl=en"
               target="_blank"
               rel="noreferrer"
-              className="text-black dark:text-white text-2xl hover:text-yellow-500 transition ease-out duration-500"
+              className="text-black dark:text-white text-2xl hover:text-orange-500 transition ease-out duration-500"
             >
               <FaInstagram />
             </Link>
@@ -103,7 +103,7 @@ const Footer = () => {
         <div className="flex-grow p-0 grid grid-cols-2 items-center justify-around lg:border-r-3 border-b-3 lg:border-b-0 border-dashed border-gray-500">
           {linksList.map((link, index) => (
             <p key={index} className="text-center border-b-[1.5px] border-dotted border-gray-500 py-2 mb-1 relative">
-              <Link to={link.to}  className="text-black dark:text-white hover:text-yellow-500 capitalize">
+              <Link to={link.to}  className="text-black dark:text-white hover:text-orange-500 capitalize">
                 {link.title}
               </Link>
               {link.description && (
@@ -114,11 +114,11 @@ const Footer = () => {
             </p>
           ))}
         </div>
-        <div className="flex flex-col justify-center items-center text-center w-full lg:w-[32.5%] font-bold text-black dark:white my-4 lg:my-0">
+        <div className="flex flex-col justify-center items-center text-center w-full lg:w-[32.5%] font-bold text-black dark:text-white my-4 lg:my-0">
           <span className="text-3xl">We're here</span>
-          <span className="text-2xl text-yellow-500 mb-4">Let's talk</span>
+          <span className="text-2xl text-orange-600 mb-4">Let's talk</span>
           <Link to="/contact" className="w-1/2">
-            <button className="w-full text-black dark:text-white border-2 border-yellow-500 hover:bg-yellow-500">
+            <button className="w-full text-black dark:text-white border-2 border-orange-500 hover:bg-orange-500">
               Get in Touch
             </button>
           </Link>

@@ -162,7 +162,7 @@ const User = () => {
           <div className="flex flex-col md:flex-row md:space-x-4 justify-between items-center space-y-2 md:space-y-0 w-full md:w-[72vw]">
             <div>
               <div className="flex flex-col items-center">
-                <Label className="text-orange-600 font-semibold mb-2">
+                <Label className=" font-semibold mb-2">
                   Profile <span className="text-red-700">*</span>
                 </Label>
                 <div className="relative w-32 h-32 border border-gray-300 rounded-md overflow-hidden">
@@ -188,19 +188,19 @@ const User = () => {
             <div className="flex flex-col space-y-0 w-full md-w-[60vw] md:space-y-2">
               <div className="flex flex-col md:flex-row md:space-x-2 justify-between items-center">
                 <div className="w-full md:w-[32%]">
-                  <Label className="text-orange-600 font-semibold">
+                  <Label className=" font-semibold">
                     Email <span className="text-red-500">*</span>
                   </Label>
                   <Input type="email" className="bg-gray-100" />
                 </div>
                 <div className="w-full md:w-[32%]">
-                  <Label className="text-orange-600 font-semibold">
+                  <Label className=" font-semibold">
                     Name <span className="text-red-500">*</span>
                   </Label>
                   <Input type="text" className="bg-gray-100" />
                 </div>
                 <div className="w-full md:w-[32%]">
-                  <Label className="text-orange-600 font-semibold">
+                  <Label className=" font-semibold">
                     Mobile <span className="text-red-500">*</span>
                   </Label>
                   <Input type="tel" className="bg-gray-100" />
@@ -208,7 +208,7 @@ const User = () => {
               </div>
               <div className="flex flex-col md:flex-row md:space-x-2 justify-between items-center">
                 <div className="w-full md:w-[32%]">
-                  <Label className="text-orange-600 font-semibold">
+                  <Label className=" font-semibold">
                     Gender <span className="text-red-500">*</span>
                   </Label>
                   <div className="border rounded-lg bg-gray-100  ">
@@ -224,13 +224,13 @@ const User = () => {
                   </div>
                 </div>
                 <div className="w-full md:w-[32%]">
-                  <Label className="text-orange-600 font-semibold">
+                  <Label className=" font-semibold">
                     DOB <span className="text-red-500">*</span>
                   </Label>
                   <Input type="date" className="bg-gray-100" />
                 </div>
                 <div className="w-full md:w-[32%]">
-                  <Label className="text-orange-600 font-semibold">
+                  <Label className=" font-semibold">
                     Roll Number <span className="text-red-500">*</span>
                   </Label>
                   <Input type="text" className="bg-gray-100" />
@@ -241,7 +241,7 @@ const User = () => {
 
           {/* Address Section */}
           <div className="w-full md:w-[72vw]">
-            <Label className="text-orange-600 font-semibold">
+            <Label className=" font-semibold">
               Permanent Address <span className="text-red-500">*</span>
             </Label>
             <Input type="text" className="h-[100px]  bg-gray-100" />
@@ -249,7 +249,7 @@ const User = () => {
 
           <div className="flex flex-col md:flex-row md:space-x-2 items-center justify-between w-full md:w-[72vw]">
   <div className="w-full flex flex-col space-y-2 md:w-[32%]">
-    <Label className="text-orange-600 font-semibold">
+    <Label className=" font-semibold">
       Category <span className="text-red-500">*</span>
     </Label>
     <div className="border rounded-lg bg-gray-100">
@@ -269,7 +269,7 @@ const User = () => {
   </div>
 
   <div className="w-full flex flex-col space-y-2 md:w-[32%]">
-    <Label className="text-orange-600 font-semibold">
+    <Label className=" font-semibold">
       Department <span className="text-red-500">*</span>
     </Label>
     <div className="border rounded-lg bg-gray-100">
@@ -289,7 +289,7 @@ const User = () => {
   </div>
 
   <div className="w-full flex flex-col space-y-2 md:w-[32%]">
-    <Label className="text-orange-600 font-semibold">
+    <Label className=" font-semibold">
       Hall <span className="text-red-500">*</span>
     </Label>
     <div className="border rounded-lg bg-gray-100">
@@ -313,7 +313,7 @@ const User = () => {
           {/* Update Button */}
           <div className="flex flex-col md:flex-row space-y-4 md:space-x-2 md:space-y-6 justify-between items-center w-full md:w-[72vw]">
             <div className="w-full md:w-[32%]">
-              <Label className="text-orange-600 font-semibold">
+              <Label className=" font-semibold">
                 Room Number <span className="text-red-500">*</span>
               </Label>
               <Input type="text" className="bg-gray-100" />

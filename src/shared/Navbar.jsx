@@ -30,7 +30,7 @@ const Navbar = () => {
   };
 
   return (
-    <div className={`flex flex-wrap py-4 px-6 w-full justify-between items-center`}>
+    <div className={`flex flex-wrap py-4 px-6 w-full justify-between items-center  border-b mb-2 bg-[#eff5fb] text-[#081721] dark:bg-[#040a10] dark:text-[#deedf7]`}>
       <div className="flex items-center space-x-5">
         {/* Hamburger Icon for mobile view */}
         <button
@@ -58,8 +58,8 @@ const Navbar = () => {
           <Link key={item.name} to={item.path}>
             <li
               className={`${
-                location.pathname === item.path ? "text-orange-600" : "text-black dark:text-white"
-              } font-semibold cursor-pointer hover:underline hover:underline-offset-4 hover:decoration-orange-500 transition-all`}
+                location.pathname === item.path ? "text-[#ff7300]" : ""
+              } font-semibold cursor-pointer hover:underline hover:underline-offset-8 hover:decoration-[#ff7300] transition-all`}
             >
               {item.name}
             </li>
@@ -74,10 +74,10 @@ const Navbar = () => {
         {!user ? (
           <div className="flex space-x-4">
             <Link to="/login">
-              <Button className="text-sm md:text-base">Login</Button>
+              <Button className="bg-[#040a10] text-[#deedf7] dark:bg-[#deedf7] dark:text-[#081721] text-sm md:text-base">Login</Button>
             </Link>
             <Link to="/signup">
-              <Button className="bg-red-600 hover:bg-red-700 text-sm md:text-base">
+              <Button className="bg-[#ff7300] hover:bg-orange-600 text-sm md:text-base">
                 Register
               </Button>
             </Link>
@@ -89,20 +89,20 @@ const Navbar = () => {
                 <AvatarImage src="https://github.com/shadcn.png" />
               </Avatar>
             </PopoverTrigger>
-            <PopoverContent className="flex flex-col w-[200px] p-0">
+            <PopoverContent className="bg-[#deedf7] flex flex-col w-[200px] p-0">
               <Link to="/user">
-                <Button className="bg-white text-black hover:text-orange-600 hover:bg-white border w-full">
+                <Button className="bg-white text-black hover:text-orange-600 hover:bg-white border-b-2 border-b-gray-300 w-full rounded-none">
                   <UserRoundPen></UserRoundPen>My Profile
                 </Button>
               </Link>
               <Link>
                 {" "}
-                <Button className="bg-white text-black hover:text-orange-600 hover:bg-white border w-full ">
+                <Button className="bg-white text-black hover:text-orange-600 hover:bg-white border-b-2 border-b-gray-300 w-full rounded-none ">
                   <Settings></Settings>Change Password
                 </Button>
               </Link>
               <Button
-                className="bg-white text-black hover:text-orange-600 hover:bg-white border w-full"
+                className="bg-white text-black hover:text-orange-600 hover:bg-white border-b-2 border-b-gray-300 w-full rounded-none"
                 onClick={() => setUser(false)}
               >
                 <LogOut></LogOut>Logout

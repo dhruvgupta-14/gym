@@ -28,7 +28,7 @@ const DarkModeToggle = () => {
   return (
     <button
       onClick={toggleDarkMode}
-      className={`${isDarkMode?"bg-white text-black":"bg-black text-white "} p-2 `}
+      className={`${isDarkMode?"bg-[#040a10] text-[#deedf7] hover:shadow-lg hover:shadow-white":" bg-[#eff5fb] text-[#081721] hover:shadow-black hover:shadow-lg duration-150"} p-2 `}
       
     >
       <Moon></Moon>
