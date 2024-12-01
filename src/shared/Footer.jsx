@@ -1,67 +1,59 @@
 import React from 'react'
 import { FaFacebook, FaGithub, FaYoutube, FaInstagram } from 'react-icons/fa'
 import tsglogo from "@/assets/tsglogo.png";
+import { Link } from 'react-router-dom';
 
 const Footer = () => {
   const linksList = [
     {
       title: "Counselling Centre",
-      href: "http://www.counsellingcentre.iitkgp.ac.in/",
-      target: "_blank",
+      to: "http://www.counsellingcentre.iitkgp.ac.in/",
     },
     {
       title: "IIT KGP Website",
-      href: "http://www.iitkgp.ac.in/",
-      target: "_blank",
+      to: "http://www.iitkgp.ac.in/",
     },
     {
       title: "Yellow Pages",
-      href: "https://wiki.metakgp.org/w/Yellow_pages",
-      target: "_blank",
+      to: "https://wiki.metakgp.org/w/Yellow_pages",
     },
     {
       title: "HMC",
       description : "Hall Management Center",
-      href: "http://www.hmc.iitkgp.ac.in/web/",
-      target: "_blank",
+      to: "http://www.hmc.iitkgp.ac.in/web/",
     },
     {
       title: "Library",
-      href: "https://library.iitkgp.ac.in/",
-      target: "_blank",  
+      to: "https://library.iitkgp.ac.in/", 
     },
     {
       title: "ERP",
-      href: "https://erp.iitkgp.ac.in/SSOAdministration/login.htm?sessionToken=F90F79C925A0FE0DC48AE7CBFDE3D20A.worker1&requestedUrl=https://erp.iitkgp.ac.in/IIT_ERP3/",
-      target: "_blank",
+      to: "https://erp.iitkgp.ac.in/SSOAdministration/login.htm?sessionToken=F90F79C925A0FE0DC48AE7CBFDE3D20A.worker1&requestedUrl=https://erp.iitkgp.ac.in/IIT_ERP3/",
       
     },
     {
       title: "Your Dost",
-      href: "https://wiki.metakgp.org/w/Yellow_pages/",
-      target: "_blank",
+      to: "https://wiki.metakgp.org/w/Yellow_pages/",
     },
     {
       title: "Grievance Form",
-      href: "https://docs.google.com/forms/d/e/1FAIpQLSft9FXZYvLiNt3oy0K3Iu4d6HoE830RhNWFHMXx1R4IjlhHKA/viewform",
-      target: "_blank",
+      to: "https://docs.google.com/forms/d/e/1FAIpQLSft9FXZYvLiNt3oy0K3Iu4d6HoE830RhNWFHMXx1R4IjlhHKA/viewform",
     },
     {
       title: "CIC",
-      href: "http://www.cic.iitkgp.ac.in/",
-      target: "_blank", 
+      to: "http://www.cic.iitkgp.ac.in/",
       description : "Computer & Informatics Center", 
     },
     {
       title:"Apna IIT",
       description:"Accesible on campus network",
       class:"tooltiptext",
-      href: "http://apna.iitkgp.ac.in/",
-      target:"_blank",
+      to: "http://apna.iitkgp.ac.in/",
+      
     }  
   ]
   return (
-    <footer className="w-full bg-black ">
+    <footer className="w-full bg-gray-50 dark:bg-black shadow-lg rounded-lg border ">
       <div className="w-[95%] mx-auto flex justify-between  pb-4 flex-col lg:flex-row pt-[16px]">
         <div className="flex flex-col justify-center items-center text-center w-full lg:w-[32.5%] border-b-3 lg:border-r-3 lg:border-b-0 border-dashed border-gray-500">
           <div className=" mb-2 hidden lg:block">
@@ -71,7 +63,7 @@ const Footer = () => {
               className='w-[100px]'
             />
           </div>
-          <div className="text-white">
+          <div className="text-black dark:text-white">
             <h2 className="text-xl">Technology Students' Gymkhana</h2>
             <p className="text-center text-lg mb-4">
               Indian Institute of Technology Kharagpur,
@@ -80,46 +72,40 @@ const Footer = () => {
             </p>
           </div>
           <div className="flex justify-around w-full px-20">
-            <a
-              href="https://www.facebook.com/TSG.IITKharagpur"
-              target="_blank"
-              rel="noreferrer"
-              className="text-white text-2xl hover:text-yellow-500 transition ease-out duration-500"
+            <Link
+              to="https://www.facebook.com/TSG.IITKharagpur"
+              className="text-black dark:text-white text-2xl hover:text-yellow-500 transition ease-out duration-500"
             >
               <FaFacebook />
-            </a>
-            <a
-              href="https://github.com/tsg-iitkgp"
-              target="_blank"
-              rel="noreferrer"
-              className="text-white text-2xl hover:text-yellow-500 transition ease-out duration-500"
+            </Link>
+            <Link
+              to="https://github.com/tsg-iitkgp"
+              className="text-black dark:text-white text-2xl hover:text-yellow-500 transition ease-out duration-500"
             >
               <FaGithub />
-            </a>
-            <a
-              href="https://www.youtube.com/channel/UCuTNELMlkNfJxAQ2vGJIe5Q"
-              target="_blank"
-              rel="noreferrer"
-              className="text-white text-2xl hover:text-yellow-500 transition ease-out duration-500"
+            </Link>
+            <Link
+              to="https://www.youtube.com/channel/UCuTNELMlkNfJxAQ2vGJIe5Q"
+              className="text-black dark:text-white text-2xl hover:text-yellow-500 transition ease-out duration-500"
             >
               <FaYoutube />
-            </a>
-            <a
+            </Link>
+            <Link
               href="https://www.instagram.com/tsg.iitkharagpur/?hl=en"
               target="_blank"
               rel="noreferrer"
-              className="text-white text-2xl hover:text-yellow-500 transition ease-out duration-500"
+              className="text-black dark:text-white text-2xl hover:text-yellow-500 transition ease-out duration-500"
             >
               <FaInstagram />
-            </a>
+            </Link>
           </div>
         </div>
         <div className="flex-grow p-0 grid grid-cols-2 items-center justify-around lg:border-r-3 border-b-3 lg:border-b-0 border-dashed border-gray-500">
           {linksList.map((link, index) => (
             <p key={index} className="text-center border-b-[1.5px] border-dotted border-gray-500 py-2 mb-1 relative">
-              <a href={link.href} target={link.target} rel="noreferrer" className="text-white hover:text-yellow-500 capitalize">
+              <Link to={link.to}  className="text-black dark:text-white hover:text-yellow-500 capitalize">
                 {link.title}
-              </a>
+              </Link>
               {link.description && (
                 <span className="absolute right-[-120%] top-1/2 transform -translate-y-1/2 w-32 bg-gray-500 text-white text-xs rounded-lg px-2 py-1 hidden group-hover:inline">
                   {link.description}
@@ -128,18 +114,18 @@ const Footer = () => {
             </p>
           ))}
         </div>
-        <div className="flex flex-col justify-center items-center text-center w-full lg:w-[32.5%] font-bold text-white my-4 lg:my-0">
+        <div className="flex flex-col justify-center items-center text-center w-full lg:w-[32.5%] font-bold text-black dark:white my-4 lg:my-0">
           <span className="text-3xl">We're here</span>
           <span className="text-2xl text-yellow-500 mb-4">Let's talk</span>
-          <a href="https://gymkhana.iitkgp.ac.in/ContactUs" className="w-1/2">
-            <button className="w-full text-white border-2 border-yellow-500 hover:bg-yellow-500">
+          <Link to="/contact" className="w-1/2">
+            <button className="w-full text-black dark:text-white border-2 border-yellow-500 hover:bg-yellow-500">
               Get in Touch
             </button>
-          </a>
+          </Link>
         </div>
       </div>
-      <div className="w-[70%] bg-transparent border-b border-white mx-auto my-[16px]"></div>
-      <div className="text-center text-white mt-[16px]">
+      <div className="w-[70%] bg-transparent border-b border-black dark:border-white mx-auto my-[16px]"></div>
+      <div className="text-center text-black dark:text-white mt-[16px]">
         <p>
           &copy; Technology Students' Gymkhana, IIT Kharagpur &diams;{' '}
          

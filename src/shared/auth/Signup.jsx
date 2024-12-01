@@ -14,6 +14,7 @@ import {
   CircleChevronRight,
   Image,
   Lock,
+  LockKeyhole,
   Mail,
   Phone,
   User,
@@ -101,6 +102,16 @@ const Signup = () => {
             <Input
               type="password"
               placeholder="Password"
+              name="password"
+              // value={input.password}
+              // onChange={inputHadler}
+            ></Input>
+          </div>
+          <div className="my-2 flex items-center space-x-1">
+            <LockKeyhole></LockKeyhole>
+            <Input
+              type="password"
+              placeholder="Confirm Password"
               name="password"
               // value={input.password}
               // onChange={inputHadler}
