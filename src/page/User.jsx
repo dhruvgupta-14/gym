@@ -12,7 +12,14 @@ import React, { useState } from "react";
 import { FaEdit } from "react-icons/fa";
 import profile from "@/assets/profile-icon-design-free-vector.jpg";
 import { Button } from "@/components/ui/button";
-import { Blinds, FolderKanban, NotebookText, Printer, Settings, UserRoundPen } from "lucide-react";
+import {
+  Blinds,
+  FolderKanban,
+  NotebookText,
+  Printer,
+  Settings,
+  UserRoundPen,
+} from "lucide-react";
 
 const User = () => {
   const categories = [
@@ -122,28 +129,38 @@ const User = () => {
     }
   };
   return (
-    //   <Layout >
-
-    // </Layout>
     <Layout navOpt="My Account" navOpt2="Edit Profile">
-      <div className="flex flex-wrap">
-        <aside className="border w-[18vw]">
-          <div className="border w-full py-2 px-4 flex items-center space-x-2"><UserRoundPen></UserRoundPen>Edit Profile</div>
-          <div className="border w-full py-2 px-4 flex items-center space-x-2"><Settings></Settings>Change Password</div>
-          <div className="border w-full py-2 px-4">
-            <div><FolderKanban></FolderKanban>Forms</div>
-            <div className="flex flex-col border">
-              <span className="border p-2" ><NotebookText></NotebookText>Semester Membership</span>
-              <span className="border p-2"><NotebookText></NotebookText>Annual Membership</span>
-              </div>
+      <div className="flex flex-wrap ">
+        <aside className="border w-full lg:w-[18vw] mb-4 md:mb-0">
+          <div className="border w-full py-2 px-4 flex items-center space-x-2">
+            <UserRoundPen></UserRoundPen>Edit Profile
           </div>
-          <div className="border w-full py-2 px-4"><Printer></Printer>Print iCard</div>
-          <div className="border w-full py-2 px-4"><Blinds></Blinds>Slot Change</div>
+          <div className="border w-full py-2 px-4 flex items-center space-x-2">
+            <Settings></Settings>Change Password
+          </div>
+          <div className="border w-full py-2 px-4">
+            <div>
+              <FolderKanban></FolderKanban>Forms
+            </div>
+            <div className="flex flex-col border">
+              <span className="border p-2">
+                <NotebookText></NotebookText>Semester Membership
+              </span>
+              <span className="border p-2">
+                <NotebookText></NotebookText>Annual Membership
+              </span>
+            </div>
+          </div>
+          <div className="border w-full py-2 px-4">
+            <Printer></Printer>Print iCard
+          </div>
+          <div className="border w-full py-2 px-4">
+            <Blinds></Blinds>Slot Change
+          </div>
         </aside>
-        <form >
-        <div className="flex flex-wrap flex-col justify-center space-y-6 px-4 w-[72vw]">
-          <div className="flex flex-wrap  justify-between items-center ">
-            <div className=" overflow-hidden">
+        <form className="flex flex-col justify-center md:space-y-6 px-4 w-full md:w-[72vw]">
+          <div className="flex flex-col md:flex-row md:space-x-4 justify-between items-center space-y-2 md:space-y-0 w-full md:w-[72vw]">
+            <div>
               <div className="flex flex-col items-center">
                 <Label className="text-orange-600 font-semibold mb-2">
                   Profile <span className="text-red-700">*</span>
@@ -168,35 +185,35 @@ const User = () => {
               </div>
             </div>
             {/* Profile Information */}
-            <div className="flex flex-col space-y-4 w-[60vw]">
-              <div className="flex flex-wrap justify-between items-center">
-                <div className="min-w-[220px]">
+            <div className="flex flex-col space-y-0 w-full md-w-[60vw] md:space-y-2">
+              <div className="flex flex-col md:flex-row md:space-x-2 justify-between items-center">
+                <div className="w-full md:w-[32%]">
                   <Label className="text-orange-600 font-semibold">
                     Email <span className="text-red-500">*</span>
                   </Label>
                   <Input type="email" className="bg-gray-100" />
                 </div>
-                <div className="min-w-[220px]">
+                <div className="w-full md:w-[32%]">
                   <Label className="text-orange-600 font-semibold">
                     Name <span className="text-red-500">*</span>
                   </Label>
                   <Input type="text" className="bg-gray-100" />
                 </div>
-                <div className="min-w-[220px]">
+                <div className="w-full md:w-[32%]">
                   <Label className="text-orange-600 font-semibold">
                     Mobile <span className="text-red-500">*</span>
                   </Label>
                   <Input type="tel" className="bg-gray-100" />
                 </div>
               </div>
-              <div className="flex flex-wrap justify-between items-center">
-                <div className="min-w-[220px]">
+              <div className="flex flex-col md:flex-row md:space-x-2 justify-between items-center">
+                <div className="w-full md:w-[32%]">
                   <Label className="text-orange-600 font-semibold">
                     Gender <span className="text-red-500">*</span>
                   </Label>
-                  <div className="border bg-gray-100 ">
+                  <div className="border rounded-lg bg-gray-100  ">
                     <Select>
-                      <SelectTrigger className="min-w-[220px]">
+                      <SelectTrigger className="w-full ">
                         <SelectValue placeholder="Select Gender" />
                       </SelectTrigger>
                       <SelectContent>
@@ -206,13 +223,13 @@ const User = () => {
                     </Select>
                   </div>
                 </div>
-                <div className="min-w-[220px]">
+                <div className="w-full md:w-[32%]">
                   <Label className="text-orange-600 font-semibold">
                     DOB <span className="text-red-500">*</span>
                   </Label>
                   <Input type="date" className="bg-gray-100" />
                 </div>
-                <div className="min-w-[220px]">
+                <div className="w-full md:w-[32%]">
                   <Label className="text-orange-600 font-semibold">
                     Roll Number <span className="text-red-500">*</span>
                   </Label>
@@ -223,76 +240,79 @@ const User = () => {
           </div>
 
           {/* Address Section */}
-          <div>
+          <div className="w-full md:w-[72vw]">
             <Label className="text-orange-600 font-semibold">
               Permanent Address <span className="text-red-500">*</span>
             </Label>
             <Input type="text" className="h-[100px]  bg-gray-100" />
           </div>
 
-          <div className="flex flex-wrap justify-between items-center">
-            <div className="min-w-[220px]">
-              <Label className="text-orange-600 font-semibold">
-                Category <span className="text-red-500">*</span>
-              </Label>
-              <div className="border bg-gray-100 ">
-                <Select>
-                  <SelectTrigger className="min-w-[220px]">
-                    <SelectValue placeholder="Select Category" />
-                  </SelectTrigger>
-                  <SelectContent>
-                    {categories.map((category, index) => (
-                      <SelectItem key={index} value={category}>
-                        {category}
-                      </SelectItem>
-                    ))}
-                  </SelectContent>
-                </Select>
-              </div>
-            </div>
-            <div className="min-w-[220px]">
-              <Label className="text-orange-600 font-semibold">
-                Department <span className="text-red-500">*</span>
-              </Label>
-              <div className="border bg-gray-100 ">
-                <Select>
-                  <SelectTrigger className="min-w-[220px]">
-                    <SelectValue placeholder="Select Department" />
-                  </SelectTrigger>
-                  <SelectContent>
-                    {departments.map((category, index) => (
-                      <SelectItem key={index} value={category}>
-                        {category}
-                      </SelectItem>
-                    ))}
-                  </SelectContent>
-                </Select>
-              </div>
-            </div>
-            <div className="min-w-[220px]">
-              <Label className="text-orange-600 font-semibold">
-                Hall <span className="text-red-500">*</span>
-              </Label>
-              <div className="border bg-gray-100 ">
-                <Select>
-                  <SelectTrigger className="min-w-[220px]">
-                    <SelectValue placeholder="Select Hall" />
-                  </SelectTrigger>
-                  <SelectContent>
-                    {halls.map((category, index) => (
-                      <SelectItem key={index} value={category}>
-                        {category}
-                      </SelectItem>
-                    ))}
-                  </SelectContent>
-                </Select>
-              </div>
-            </div>
-          </div>
+          <div className="flex flex-col md:flex-row md:space-x-2 items-center justify-between w-full md:w-[72vw]">
+  <div className="w-full flex flex-col space-y-2 md:w-[32%]">
+    <Label className="text-orange-600 font-semibold">
+      Category <span className="text-red-500">*</span>
+    </Label>
+    <div className="border rounded-lg bg-gray-100">
+      <Select>
+        <SelectTrigger className="w-full">
+          <SelectValue placeholder="Select Category" />
+        </SelectTrigger>
+        <SelectContent>
+          {categories.map((category, index) => (
+            <SelectItem key={index} value={category}>
+              {category}
+            </SelectItem>
+          ))}
+        </SelectContent>
+      </Select>
+    </div>
+  </div>
+
+  <div className="w-full flex flex-col space-y-2 md:w-[32%]">
+    <Label className="text-orange-600 font-semibold">
+      Department <span className="text-red-500">*</span>
+    </Label>
+    <div className="border rounded-lg bg-gray-100">
+      <Select>
+        <SelectTrigger className="w-full">
+          <SelectValue placeholder="Select Department" />
+        </SelectTrigger>
+        <SelectContent>
+          {departments.map((category, index) => (
+            <SelectItem key={index} value={category}>
+              {category}
+            </SelectItem>
+          ))}
+        </SelectContent>
+      </Select>
+    </div>
+  </div>
+
+  <div className="w-full flex flex-col space-y-2 md:w-[32%]">
+    <Label className="text-orange-600 font-semibold">
+      Hall <span className="text-red-500">*</span>
+    </Label>
+    <div className="border rounded-lg bg-gray-100">
+      <Select>
+        <SelectTrigger className="w-full">
+          <SelectValue placeholder="Select Hall" />
+        </SelectTrigger>
+        <SelectContent>
+          {halls.map((category, index) => (
+            <SelectItem key={index} value={category}>
+              {category}
+            </SelectItem>
+          ))}
+        </SelectContent>
+      </Select>
+    </div>
+  </div>
+</div>
+
 
           {/* Update Button */}
-          <div className="flex flex-wrap justify-between items-center">
-            <div className="min-w-[220px]">
+          <div className="flex flex-col md:flex-row space-y-4 md:space-x-2 md:space-y-6 justify-between items-center w-full md:w-[72vw]">
+            <div className="w-full md:w-[32%]">
               <Label className="text-orange-600 font-semibold">
                 Room Number <span className="text-red-500">*</span>
               </Label>
@@ -302,9 +322,7 @@ const User = () => {
               Update
             </Button>
           </div>
-        </div>
         </form>
-       
       </div>
     </Layout>
   );

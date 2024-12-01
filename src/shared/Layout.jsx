@@ -5,7 +5,7 @@ import Footer from "./Footer";
 const Layout = (props) => {
   return (
     <div className="overflow-x-hidden">
-      <Navbar className="fixed top-0 z-[50]" />
+      <Navbar />
       <div className="bg-orange-600 w-full h-[100px] md:h-[120px] flex flex-col px-6 md:px-16 py-4  relative">
         <h1 className="text-white text-2xl md:text-3xl font-semibold">
           {props.navOpt2}
@@ -19,7 +19,7 @@ const Layout = (props) => {
           </span>
         </div>
       </div>
-      <div className="flex-grow px-4 sm:px-6 md:px-16 py-4 md:py-6">
+      <div className="flex-grow px-4 sm:px-4 md:px-8 py-4 md:py-6">
         {props.children}
       </div>
       <Footer />

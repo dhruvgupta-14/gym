@@ -122,21 +122,17 @@ const Navbar = () => {
             <X className="h-full w-full" />
           </button>
           <ul className="flex flex-col space-y-4">
-            <li className="text-black font-semibold cursor-pointer hover:underline hover:underline-offset-4 hover:decoration-orange-500 transition-all">
-              RULES & REGULATIONS
+          {menuItems.map((item) => (
+          <Link key={item.name} to={item.path}>
+            <li
+              className={`${
+                location.pathname === item.path ? "text-orange-600" : "text-black dark:text-white"
+              } font-semibold cursor-pointer hover:underline hover:underline-offset-4 hover:decoration-orange-500 transition-all`}
+            >
+              {item.name}
             </li>
-            <li className="text-black font-semibold cursor-pointer hover:underline hover:underline-offset-4 hover:decoration-orange-500 transition-all">
-              NOTICE
-            </li>
-            <li className="text-black font-semibold cursor-pointer hover:underline hover:underline-offset-4 hover:decoration-orange-500 transition-all">
-              IMPORTANT INFO
-            </li>
-            <li className="text-black font-semibold cursor-pointer hover:underline hover:underline-offset-4 hover:decoration-orange-500 transition-all">
-              CONTACT
-            </li>
-            <li className="text-black font-semibold cursor-pointer hover:underline hover:underline-offset-4 hover:decoration-orange-500 transition-all">
-              MY ACCOUNT
-            </li>
+          </Link>
+        ))} 
           </ul>
         </div>
       )}
