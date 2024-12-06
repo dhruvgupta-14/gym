@@ -172,6 +172,7 @@ const User = () => {
                         <input
                           type={user.type}
                           name={user.name}
+                          pattern={user.pattern||""}
                           className="block py-2.5 px-0 w-full text-sm text-gray-900 bg-transparent  border-b-2 border-gray-900 dark:border-gray-50 dark:focus:border-orange-600 focus:outline-none  focus:border-orange-600 peer"
                           placeholder=""
                           required
@@ -261,6 +262,7 @@ const User = () => {
                         <input
                           type={user.type}
                           name={user.name}
+                          pattern={user.pattern||""}
                           className="block py-2.5 px-0 w-full text-sm text-gray-900 bg-transparent  border-b-2 border-gray-900 dark:border-gray-50 dark:focus:border-orange-600 focus:outline-none  focus:border-orange-600 peer"
                           placeholder=""
                           required
