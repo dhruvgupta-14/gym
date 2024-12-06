@@ -47,7 +47,7 @@ const Heropage = (props) => {
       <img
         src={image}
         alt="IIT Kharagpur"
-        className="w-[96vw] border rounded-lg max-h-[85vh] "
+        className="w-[96vw] border rounded-lg min-h-[60vh] max-h-[85vh] "
       />
     <div className="absolute top-0 bottom-0 w-[96vw] max-h-[85vh] rounded-lg bg-[#f5b682] opacity-50"></div>
       {/* Content Overlay */}

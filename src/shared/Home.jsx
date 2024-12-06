@@ -3,6 +3,7 @@ import Navbar from './Navbar'
 import Heropage from './Heropage'
 import Slots from './Slots'
 import Footer from './Footer'
+import Cards from './Cards'
 
 
 const Home = () => {
@@ -16,7 +17,7 @@ const Home = () => {
       <Navbar/>
       <Heropage onScrollToSlots={Scroll}/>
       <div ref={scrollRef}> 
-        <Slots />
+        <Cards />
       </div>
       <Footer/>
     </div>

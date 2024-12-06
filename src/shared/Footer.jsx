@@ -1,6 +1,6 @@
 import React from 'react'
 import { FaFacebook, FaGithub, FaYoutube, FaInstagram } from 'react-icons/fa'
-import tsglogo from "@/assets/tsglogo.png";
+import tsglogo from "@/assets/tsglogo-removebg-preview.png";
 import { Link } from 'react-router-dom';
 
 const Footer = () => {
@@ -118,7 +118,7 @@ const Footer = () => {
           <span className="text-3xl">We're here</span>
           <span className="text-2xl text-orange-600 mb-4">Let's talk</span>
           <Link to="/contact" className="w-1/2">
-            <button className="w-full text-black dark:text-white border-2 border-orange-500 hover:bg-orange-500">
+            <button className="w-full text-black dark:text-white border-2 border-orange-500 hover:bg-orange-500 rounded-xl py-2">
               Get in Touch
             </button>
           </Link>

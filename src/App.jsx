@@ -17,7 +17,7 @@ const App = () => {
     <Route path="/" element={<Home />} />
     <Route path="/login" element={<Login />} />
     <Route path="/signup" element={<Signup />} />
-    <Route path="/user" element={<User />} />
+    <Route path="/user/editProfile" element={<User />} />
     <Route path="/rules&regulation" element={<Rule/>} />
     <Route path="/notice" element={<Notice/>} />
     <Route path="/importantInfo" element={<ImportantInfo/>} />
