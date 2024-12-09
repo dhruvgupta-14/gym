@@ -1,4 +1,5 @@
 import { Moon } from 'lucide-react';
+import { CiDark } from "react-icons/ci";
 import React, { useState, useEffect } from 'react';
 
 const DarkModeToggle = () => {
@@ -27,10 +28,10 @@ const DarkModeToggle = () => {
   return (
     <button
       onClick={toggleDarkMode}
-      className={`${isDarkMode?" text-[#deedf7] hover:shadow-lg hover:shadow-white":" bg-[#eff5fb] text-[#081721]  duration-150"} p-2 border-0`}
+      className='text-center'
       
     >
-      <Moon></Moon>
+      <CiDark  className={`h-10 w-10 ${isDarkMode?" text-[#deedf7]":"  text-[#081721]  duration-150"}  `}></CiDark>
     </button>
   );
 };

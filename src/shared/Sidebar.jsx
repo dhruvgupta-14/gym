@@ -35,18 +35,18 @@ const Sidebar = () => {
     { tag: Blinds, title: "Slot Change", to: "/user/slotChange" },
   ];
   return (
-    <aside className="border">
+    <aside className="border flex-row flex lg:flex-col bg-white h-full">
       {sidebar.map((sidebarItem, index) => {
         if (sidebarItem.subItems) {
           return (
-            <div key={index} className="border-b  py-3 px-4 w-full">
+            <div key={index} className="border-b py-3 px-4 w-full text-nowrap">
               <div className="flex items-center space-x-2 mb-2 w-full">
                 {React.createElement(sidebarItem.tag)}
                 <span>{sidebarItem.title}</span>
               </div>
               <div className="flex flex-col border px-1 w-full">
                 {sidebarItem.subItems.map((subItem, subIndex) => (
-                  <Link to={subItem.to} key={subIndex} className="w-full block">
+                  <Link to={subItem.to} key={subIndex} className="w-full block text-nowrap">
                     <div
                       className={`${
                         location.pathname == sidebarItem.to

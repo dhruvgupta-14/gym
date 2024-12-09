@@ -5,7 +5,7 @@ const Slots = (props) => {
   // const props.seats = 0;
   return (
  
-      <div className="w-[260px] p-4 sm:w-[400px] mx-auto my-8 dark:bg-[#040a10] border-2 border-gray-300 shadow-lg rounded-xl shadow-orange-200 sm:p-6 space-y-4 flex flex-col items-center text-center">
+      <div className="w-[260px] p-4 sm:w-[400px] mx-auto my-8 dark:bg-[#040a10] border-2 border-gray-300 dark:border-gray-800 dark:shadow-gray-900 shadow-lg rounded-xl shadow-orange-200 sm:p-6 space-y-4 flex flex-col items-center text-center">
         <h1 className="text-base sm:text-xl font-bold text-orange-800 ">
           {props.title}
         </h1>

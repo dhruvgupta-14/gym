@@ -1,9 +1,10 @@
+import Cards from '@/shared/Cards'
+import Footer from '@/shared/Footer'
+import Heropage from '@/shared/Heropage'
+import Navbar from '@/shared/Navbar'
+import Rules from '@/shared/Rules'
 import React, { useRef } from 'react'
-import Navbar from './Navbar'
-import Heropage from './Heropage'
-import Slots from './Slots'
-import Footer from './Footer'
-import Cards from './Cards'
+
 
 
 const Home = () => {
@@ -19,6 +20,7 @@ const Home = () => {
       <div ref={scrollRef}> 
         <Cards />
       </div>
+      <Rules></Rules>
       <Footer/>
     </div>
  

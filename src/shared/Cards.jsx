@@ -42,7 +42,7 @@ const Cards = () => {
           prev === mockClasses.length - 1 ? 0 : prev + 1
         );
       }
-    }, 250);
+    }, 500);
   };
   const getVisibleCards = () => {
     const cards = [];
@@ -57,8 +57,7 @@ const Cards = () => {
   };
   return (
     <div>
-      <div className="relative w-full max-w-[1200px] mx-auto px-16">
-        {/* Navigation buttons */}
+      <div className="relative w-full max-w-[1200px] mx-auto px-16 animate-come">
         <div className="absolute inset-y-0 left-0 flex items-center z-20">
           <button
             onClick={() => navigate("left")}
@@ -70,7 +69,7 @@ const Cards = () => {
         </div>
 
         {/* Cards container */}
-        <div className="overflow-hidden py-8">
+        <div className=" overflow-hidden py-8 ">
           <div
             className={`flex justify-center items-center gap-4 ${
               slideDirection ? `carousel-slide-${slideDirection}` : ""
@@ -78,18 +77,10 @@ const Cards = () => {
           >
             {getVisibleCards().map((classInfo, idx) => (
               <div
-                key={`${currentIndex}-${idx}`}
-                className={`transition-all duration-500 ${
-                  idx === 0
-                    ? "card-prev"
-                    : idx === 1
-                    ? "card-current"
-                    : "card-next"
-                } ${
-                  !slideDirection && idx === 1
-                    ? "scale-110 -translate-y-6 z-10"
-                    : !slideDirection
-                    ? "scale-90 opacity-70"
+                key={`${idx}`}
+                className={`duration-1000 ${
+                  idx === 0 ? "card-prev": idx === 1? "card-current" : "card-next"
+                } ${ !slideDirection && idx === 1? "scale-110 -translate-y-6 ": !slideDirection? "scale-90 opacity-70"
                     : ""
                 }`}
               >
