@@ -1,31 +1,29 @@
-import Cards from '@/shared/Cards'
-import Footer from '@/shared/Footer'
-import Heropage from '@/shared/Heropage'
-import Navbar from '@/shared/Navbar'
-import Rules from '@/shared/Rules'
-import React, { useRef } from 'react'
-
-
+import Cards from "@/shared/Cards";
+import Footer from "@/shared/Footer";
+import Heropage from "@/shared/Heropage";
+import Navbar from "@/shared/Navbar";
+import Rules from "@/shared/Rules";
+import React, { useRef } from "react";
 
 const Home = () => {
-  const scrollRef=useRef(null)
-  const Scroll=()=>{
-    scrollRef.current.scrollIntoView({behaviour:'smooth'})
-  }
-  return (
+  const scrollRefForSlots = useRef(null);
+  const onScrollToSlots = () => {
+    scrollRefForSlots.current.scrollIntoView({ behaviour: "smooth" });
+  };
 
-    <div className='overflow-x-hidden bg-[#eff5fb] text-[#081721] dark:bg-[#040a10] dark:text-[#deedf7]'>
-      <Navbar/>
-      <Heropage onScrollToSlots={Scroll}/>
-      <div ref={scrollRef}> 
+  return (
+    <div className="overflow-x-hidden bg-[#eff5fb] text-[#081721] dark:bg-[#040a10] dark:text-[#deedf7]">
+      <Navbar />
+      <Heropage onScrollToSlots={onScrollToSlots} />
+      <div ref={scrollRefForSlots}>
         <Cards />
       </div>
-      <Rules></Rules>
-      <Footer/>
+      <div id="rules">
+        <Rules></Rules>
+      </div>
+      <Footer />
     </div>
- 
+  );
+};
 
-  )
-}
-
-export default Home
+export default Home;

@@ -18,7 +18,7 @@ const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
   const location = useLocation();
   const menuItems = [
-    { name: "RULES & REGULATIONS", path: "/rules&regulation" },
+    { name: "RULES & REGULATIONS", path: "/#rules" },
     { name: "NOTICES", path: "/notice" },
     { name: "CONTACT", path: "/contact" },
     { name: "MY ACCOUNT", path: "/user/editProfile" },
@@ -58,17 +58,35 @@ const Navbar = () => {
         </div>
 
         <ul className="hidden lg:flex  items-center justify-center xl:space-x-4 space-x-4 lg:text-sm">
-          {menuItems.map((item) => (
-            <Link key={item.name} to={item.path}>
-              <li
-                className={`${
-                  location.pathname === item.path ? "text-[#ff7300]" : ""
-                }   font-semibold cursor-pointer hover:underline hover:underline-offset-8 hover:decoration-[#ff7300] transition-all`}
-              >
-                {item.name}
-              </li>
-            </Link>
-          ))}
+          {menuItems.map((item, index) => {
+            if (index === 3) {
+              return (
+                <Link key={index} to={item.path}>
+                  <li
+                    className={`${
+                      location.pathname.startsWith("/user")
+                        ? "text-[#ff7300]"
+                        : ""
+                    } font-semibold cursor-pointer hover:underline hover:underline-offset-8 hover:decoration-[#ff7300] transition-all`}
+                  >
+                    {item.name}
+                  </li>
+                </Link>
+              );
+            } else {
+              return (
+                <Link key={index} to={item.path}>
+                  <li
+                    className={`${
+                      location.pathname === item.path ? "text-[#ff7300]" : ""
+                    } font-semibold cursor-pointer hover:underline hover:underline-offset-8 hover:decoration-[#ff7300] transition-all`}
+                  >
+                    {item.name}
+                  </li>
+                </Link>
+              );
+            }
+          })}
         </ul>
       </div>
 
@@ -92,7 +110,7 @@ const Navbar = () => {
           <Popover className="mx-10">
             <PopoverTrigger>
               <Avatar>
-                <AvatarImage src={profile}/>
+                <AvatarImage src={profile} />
               </Avatar>
             </PopoverTrigger>
             <PopoverContent className="bg-[#deedf7] flex flex-col w-[200px] p-0">
@@ -126,8 +144,8 @@ const Navbar = () => {
       {/* Mobile Menu - shown only when isOpen is true */}
       {isOpen && (
         <div
-          className="lg:hidden fixed top-0 right-0 
-         bg-gray-50 dark:bg-[#040a10] z-50 p-6 flex flex-col bottom-0 border-2 border-gray-100 shadow-xl gap-2 shadow-blue-300 dark:shadow-orange-400 dark:border-gray-500 rounded-r-md"
+          className="lg:hidden fixed top-0 right-0 z-[100]
+         bg-gray-50 dark:bg-[#040a10]  p-6 flex flex-col bottom-0 border-2 border-gray-100 shadow-xl gap-2 shadow-blue-300 dark:shadow-orange-400 dark:border-gray-500 rounded-r-md"
         >
           <button
             className="h-8 w-8 flex items-center justify-center mb-4 text-black dark:text-white"
@@ -136,19 +154,50 @@ const Navbar = () => {
             <X className="h-full w-full" />
           </button>
           <ul className="flex flex-col space-y-4   ">
-            {menuItems.map((item) => (
-              <Link key={item.name} to={item.path}>
-                <li
-                  className={`font-semibold cursor-pointer  transition-all px-2  rounded-md py-2 text-black  dark:text-white ${
-                    location.pathname === item.path
-                      ? "text-orange-600 hover:bg-white"
-                      : "hover:bg-orange-400"
-                  } `}
-                >
-                  {item.name}
-                </li>
-              </Link>
-            ))}
+          {menuItems.map((item, index) => {
+            // if (index === 0) {
+            //   return (
+            //     <Link onClick={props.onScrollToRules}>
+            //       <li
+            //         className={`${
+            //           location.pathname.startsWith("/user")
+            //             ? "text-[#ff7300]"
+            //             : ""
+            //         } font-semibold cursor-pointer hover:underline hover:underline-offset-8 hover:decoration-[#ff7300] transition-all`}
+            //       >
+            //         {item.name}
+            //       </li>
+            //     </Link>
+            //   );
+            // }
+            if (index === 3) {
+              return (
+                <Link key={item.name} to={item.path}>
+                  <li
+                    className={`${
+                      location.pathname.startsWith("/user")
+                        ? "text-[#ff7300]"
+                        : ""
+                    } font-semibold cursor-pointer hover:underline hover:underline-offset-8 hover:decoration-[#ff7300] transition-all`}
+                  >
+                    {item.name}
+                  </li>
+                </Link>
+              );
+            } else {
+              return (
+                <Link key={item.name} to={item.path}>
+                  <li
+                    className={`${
+                      location.pathname === item.path ? "text-[#ff7300]" : ""
+                    } font-semibold cursor-pointer hover:underline hover:underline-offset-8 hover:decoration-[#ff7300] transition-all`}
+                  >
+                    {item.name}
+                  </li>
+                </Link>
+              );
+            }
+          })}
           </ul>
           {!user ? (
             <div className=" lg:flex space-x-4 mt-4">
