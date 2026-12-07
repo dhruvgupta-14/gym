@@ -1,125 +1,86 @@
-import React from 'react'
-import { FaFacebook, FaGithub, FaYoutube, FaInstagram } from 'react-icons/fa'
+import { Link } from "react-router-dom";
+import { ArrowRight, ArrowUpRight, MapPin } from "lucide-react";
 import tsglogo from "@/assets/tsglogo-removebg-preview.png";
-import { Link} from 'react-router-dom';
+import { quickLinks, socialLinks } from "@/data/links";
+import Reveal from "./Reveal";
 
 const Footer = () => {
-  const asList = [
-    {
-      title: "Counselling Centre",
-      href: "http://www.counsellingcentre.iitkgp.ac.in/",
-    },
-    {
-      title: "IIT KGP Website",
-      href: "http://www.iitkgp.ac.in/",
-    },
-    {
-      title: "Yellow Pages",
-      href: "https://wiki.metakgp.org/w/Yellow_pages",
-    },
-    {
-      title: "HMC",
-      description : "Hall Management Center",
-      href: "http://www.hmc.iitkgp.ac.in/web/",
-    },
-    {
-      title: "Library",
-      href: "https://library.iitkgp.ac.in/", 
-    },
-    {
-      title: "ERP",
-      href: "https://erp.iitkgp.ac.in/SSOAdministration/login.htm?sessionToken=F90F79C925A0FE0DC48AE7CBFDE3D20A.worker1&requestedUrl=https://erp.iitkgp.ac.in/IIT_ERP3/",
-      
-    },
-    {
-      title: "Your Dost",
-      href: "https://wiki.metakgp.org/w/Yellow_pages/",
-    },
-    {
-      title: "Grievance Form",
-      href: "https://docs.google.com/forms/d/e/1FAIpQLSft9FXZYvLiNt3oy0K3Iu4d6HoE830RhNWFHMXx1R4IjlhHKA/viewform",
-    },
-    {
-      title: "CIC",
-      href: "http://www.cic.iitkgp.ac.in/",
-      description : "Computer & Informatics Center", 
-    },
-    {
-      title:"Apna IIT",
-      description:"Accesible on campus network",
-      class:"tooltiptext",
-      href: "http://apna.iitkgp.ac.in/",
-      
-    }  
-  ]
-  const socialLink=[
-    {href:"https://www.facebook.com/TSG.IITKharagpur",tag:FaFacebook},
-    {href:"https://github.com/tsg-iitkgp",tag:FaGithub},
-    {href:"https://www.youtube.com/channel/UCuTNELMlkNfJxAQ2vGJIe5Q",tag:FaYoutube},
-    {href:"https://www.instagram.com/tsg.iitkharagpur/?hl=en",tag:FaInstagram},
-  ]
   return (
-    <footer className="w-full bg-[#eff5fb] text-[#081721] dark:bg-[#040a10] dark:text-[#deedf7] shadow-lg rounded-lg border-t-2">
-      <div className="w-[95%] mx-auto flex justify-between items-center flex-col lg:flex-row gap-2 md:px-0  py-4 md:py-2 ">
-        <div className="flex flex-col justify-center items-center text-center w-full lg:w-[32.5%]  border-gray-500  ">
-          <div>
-            <img
-              src={tsglogo}
-              alt="TSG Logo"
-              className='w-[100px] dark:bg-gray-50 rounded p-1'
-            />
-          </div>
-          <div className="text-black dark:text-white">
-            <h2 className="text-xl ">Technology Students' Gymkhana</h2>
-            <p className="text-center text-lg mb-4">
-              Indian Institute of Technology Kharagpur,
-              <br />
-              West Bengal - 721302
-            </p>
-          </div>
-          <div className="flex justify-around w-full px-20">
-            {
-              socialLink.map((link,index)=>(
-                <a key={index}
-                href={link.href}
+    <footer className="relative mt-auto overflow-hidden border-t bg-card">
+      {/* soft brand glow */}
+      <div className="pointer-events-none absolute -top-32 left-1/2 h-64 w-[60rem] -translate-x-1/2 rounded-full bg-brand-500/10 blur-3xl" />
+
+      <div className="container relative grid gap-12 py-14 md:grid-cols-2 lg:grid-cols-[1.2fr_1.5fr_1fr]">
+        {/* Brand */}
+        <Reveal className="flex flex-col items-center text-center md:items-start md:text-left">
+          <img src={tsglogo} alt="TSG Logo" className="w-20 rounded-lg bg-white p-1.5 shadow-sm" />
+          <h2 className="mt-4 text-lg font-semibold">Technology Students&apos; Gymkhana</h2>
+          <p className="mt-1 flex items-start gap-1.5 text-sm text-muted-foreground">
+            <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-brand-500" />
+            Indian Institute of Technology Kharagpur, West Bengal – 721302
+          </p>
+          <div className="mt-5 flex gap-3">
+            {socialLinks.map(({ label, href, icon: Icon }) => (
+              <a
+                key={label}
+                href={href}
                 target="_blank"
-                className="text-black dark:text-white text-2xl hover:text-orange-500 transition ease-out duration-500"
+                rel="noopener noreferrer"
+                aria-label={label}
+                className="flex h-10 w-10 items-center justify-center rounded-full border bg-background text-lg transition-all duration-300 hover:-translate-y-1 hover:border-brand-500 hover:bg-brand-500 hover:text-white hover:shadow-lg hover:shadow-brand-500/30"
               >
-                {React.createElement(link.tag)}
+                <Icon />
               </a>
-              ))
-            }
+            ))}
           </div>
-        </div>
-        <div className="hidden  p-0 lg:grid grid-cols-2 gap-2 items-center justify-around  border-gray-500 ">
-          {asList.map((a, index) => (
-            <p key={index} className="text-center border-b-[1.5px] border-dotted border-gray-500 py-2  relative">
-              <a href={a.href} target='_blank' className="text-black dark:text-white hover:text-orange-500 capitalize">
-                {a.title}
-              </a>
-              {a.description && (
-                <span className="absolute right-[-120%] top-1/2 transform -translate-y-1/2 w-32 bg-gray-500 text-white text-xs rounded-lg px-2 py-1 hidden group-hover:inline">
-                  {a.description}
-                </span>
-              )}
-            </p>
-          ))}
-        </div>
-        <div className="flex flex-col justify-center items-center text-center w-full lg:w-[32.5%] font-bold text-black dark:text-white my-4 lg:my-0">
-          <span className="text-3xl">We're here</span>
-          <span className="text-2xl text-orange-600 mb-4">Let's talk</span>
-          <Link to="/contact" className="w-1/2">
-            <button className="px-4 text-black dark:text-white border-2 border-orange-500 hover:bg-orange-500 rounded-xl py-2">
-              Get in Touch
-            </button>
+        </Reveal>
+
+        {/* Quick links */}
+        <Reveal delay={100} className="hidden md:block">
+          <h3 className="mb-4 text-sm font-semibold uppercase tracking-wider text-muted-foreground">
+            Quick Links
+          </h3>
+          <ul className="grid grid-cols-2 gap-x-6 gap-y-2.5">
+            {quickLinks.map((link) => (
+              <li key={link.title}>
+                <a
+                  href={link.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  title={link.description}
+                  className="group inline-flex items-center gap-1 text-sm transition-colors hover:text-brand-500"
+                >
+                  {link.title}
+                  <ArrowUpRight className="h-3.5 w-3.5 -translate-x-1 opacity-0 transition-all duration-300 group-hover:translate-x-0 group-hover:opacity-100" />
+                </a>
+              </li>
+            ))}
+          </ul>
+        </Reveal>
+
+        {/* CTA */}
+        <Reveal
+          delay={200}
+          className="flex flex-col items-center text-center md:col-span-2 lg:col-span-1 lg:items-start lg:text-left"
+        >
+          <p className="font-display text-3xl font-bold">We&apos;re here.</p>
+          <p className="font-display text-2xl font-semibold text-brand-500">Let&apos;s talk.</p>
+          <p className="mt-2 max-w-xs text-sm text-muted-foreground">
+            Questions about slots, memberships or equipment? Drop us a message.
+          </p>
+          <Link
+            to="/contact"
+            className="group mt-5 inline-flex items-center gap-2 rounded-full border-2 border-brand-500 px-6 py-2.5 font-semibold transition-all duration-300 hover:bg-brand-500 hover:text-white hover:shadow-lg hover:shadow-brand-500/30"
+          >
+            Get in Touch
+            <ArrowRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
           </Link>
-        </div>
+        </Reveal>
       </div>
 
-      <div className="w-[90%]  border-b border-black dark:border-white mx-auto my-[16px]"></div>
-      <div className="text-center text-black dark:text-white my-[8px]">
-        <p >
-          &copy; Technology Students' Gymkhana, IIT Kharagpur &diams;
+      <div className="border-t">
+        <p className="container py-5 text-center text-sm text-muted-foreground">
+          &copy; {new Date().getFullYear()} Technology Students&apos; Gymkhana, IIT Kharagpur
         </p>
       </div>
     </footer>
